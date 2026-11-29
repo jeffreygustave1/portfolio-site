@@ -1,4 +1,6 @@
+// =====================
 // Show/Hide Featured Work
+// =====================
 
 const toggleButton = document.querySelector("#toggle-btn");
 const featuredWork = document.querySelector("#featured-work");
@@ -9,7 +11,74 @@ if (toggleButton && featuredWork) {
     });
 }
 
+// =====================
+// Change Text Button
+// =====================
+
+const changeTextBtn = document.querySelector("#change-text-btn");
+const welcomeMessage = document.querySelector("#welcome-message");
+
+if (changeTextBtn && welcomeMessage) {
+    changeTextBtn.addEventListener("click", () => {
+        welcomeMessage.textContent =
+            "Thanks for visiting my portfolio!";
+    });
+}
+
+// =====================
+// Style Change While Typing
+// =====================
+
+const colorInput = document.querySelector("#color-input");
+const colorText = document.querySelector("#color-text");
+
+if (colorInput && colorText) {
+
+    colorInput.addEventListener("input", () => {
+
+        if (colorInput.value.length > 0) {
+            colorText.style.color = "blue";
+        } else {
+            colorText.style.color = "black";
+        }
+
+    });
+
+}
+
+// =====================
+// Dynamic List
+// =====================
+
+const addSkillBtn = document.querySelector("#add-skill-btn");
+const skillInput = document.querySelector("#skill-input");
+const skillsList = document.querySelector("#skills-list");
+
+if (addSkillBtn && skillInput && skillsList) {
+
+    addSkillBtn.addEventListener("click", () => {
+
+        const skill = skillInput.value.trim();
+
+        if (skill !== "") {
+
+            const newItem = document.createElement("li");
+
+            newItem.textContent = skill;
+
+            skillsList.appendChild(newItem);
+
+            skillInput.value = "";
+
+        }
+
+    });
+
+}
+
+// =====================
 // Contact Form Validation
+// =====================
 
 const form = document.querySelector("#contact-form");
 
@@ -49,23 +118,7 @@ if (form) {
         if (!valid) {
             event.preventDefault();
         }
+
     });
 
-    nameInput.addEventListener("input", () => {
-        if (nameInput.value.trim() !== "") {
-            nameError.textContent = "";
-        }
-    });
-
-    emailInput.addEventListener("input", () => {
-        if (emailInput.value.trim() !== "") {
-            emailError.textContent = "";
-        }
-    });
-
-    messageInput.addEventListener("input", () => {
-        if (messageInput.value.trim() !== "") {
-            messageError.textContent = "";
-        }
-    });
 }
