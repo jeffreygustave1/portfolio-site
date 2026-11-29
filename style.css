@@ -134,3 +134,12 @@ footer {
     color: red;
     font-size: 0.9rem;
 }
+
+.hidden {
+    display: none;
+}
+
+.error {
+    color: red;
+    font-size: 0.9rem;
+}
