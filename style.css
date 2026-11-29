@@ -125,3 +125,12 @@ footer {
 .hidden {
     display: none;
 }
+
+.hidden {
+    display: none;
+}
+
+.error {
+    color: red;
+    font-size: 0.9rem;
+}
