@@ -121,3 +121,7 @@ footer {
         gap: 8px;
     }
 }
+
+.hidden {
+    display: none;
+}
